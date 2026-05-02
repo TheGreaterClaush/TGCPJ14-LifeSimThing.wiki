@@ -1,8 +1,8 @@
 == definition ==
-the player wires [[Humours|Humour]] into archetypes, "wired" means that at the moment of an evaluation in the [[interaction manager|event]] the humours wired into each archetype execute their asigned operation with the given [[humour sum|event]] and the tuning unique to the [[Agent]]
+the player wires [[Humour|Humours]] into archetypes, "wired" means that at the moment of an evaluation in the [[event|interaction manager]] the humours wired into each archetype execute their asigned operation with the given [[event|humour sum]] and the tuning unique to the [[Agent]]
 
 == 0/22 Fool ==
-Contrarian, its use is for [[Agents|Agent]] to explore differences between humours, meaning they can have a better image of another [[Agent]] even if they are completely different
+Contrarian, its use is for [[Agent|Agents]] to explore differences between humours, meaning they can have a better image of another [[Agent]] even if they are completely different
 
 it uses 2 tuning knobs
 
