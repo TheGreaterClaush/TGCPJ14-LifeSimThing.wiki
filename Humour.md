@@ -1,5 +1,4 @@
-# Humour
-## definition:
+# definition:
 humours are values assigned to Agents, Words, Phrases, Poses, Items and Machines
 
 they are player defined and come in 3 types:
