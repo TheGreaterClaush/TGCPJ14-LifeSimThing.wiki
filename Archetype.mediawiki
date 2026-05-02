@@ -1,0 +1,85 @@
+== definition ==
+the player wires [[Humours|Humour]] into archetypes, "wired" means that at the moment of an evaluation in the [[interaction manager|event]] the humours wired into each archetype execute their asigned operation with the given [[humour sum|event]] and the tuning unique to the [[Agent]]
+
+== 0/22 Fool ==
+Contrarian, its use is for [[Agents|Agent]] to explore differences between humours, meaning they can have a better image of another [[Agent]] even if they are completely different
+
+it uses 2 tuning knobs
+
+=== Intensity === 
+
+1 to 5
+
+sets how different the result has to be, to give a positive value
+
+{| class="wikitable" style="margin:auto"
+|+ Results if tuned as "intensity = 4"
+|-
+! difference !! result
+|-
+| 0 || -5
+|-
+| 1 || -3
+|-
+| 2 || -1
+|-
+| 3 || 0
+|-
+| 4 || 3
+|-
+| 5+ || 5
+|}
+
+=== Indifference ===
+
+1 to 5
+
+sets the reaction to similar results, higher indiference nullifies the negative response to same opinions
+
+{| class="wikitable" style="margin:auto"
+|+ Results if tuned as "intensity = 4 and indifference = 2"
+|-
+! difference !! result
+|-
+| 0 || -5
+|-
+| 1 || -2
+|-
+| 2 || -1
+|-
+| 3 || 0
+|-
+| 4 || 3
+|-
+| 5+ || 5
+|}
+
+== 16 Tower ==
+Close mind, its use is for [[Agents|Agent]] to close themselves from differences, developing better images of the other [[Agent]] who is in the ingroup
+
+it uses 1 tuning knob
+
+=== Range ===
+
+1 to 4
+
+sets how different is too different
+
+
+{| class="wikitable" style="margin:auto"
+|+ Results if tuned as "range 2"
+|-
+! difference !! result
+|-
+| 0 || 5
+|-
+| 1 || 3
+|-
+| 2 || 1
+|-
+| 3 || -1
+|-
+| 4 || -3
+|-
+| 5+ || -5
+|}
