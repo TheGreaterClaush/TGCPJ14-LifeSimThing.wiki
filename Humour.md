@@ -1,15 +1,18 @@
 # definition:
-humours are values assigned to Agents, Words, Phrases, Poses, Items and Machines
+humours are values assigned to [[Agents|Agent]], [[Words|Word]], [[Phrase|Phrase]], [[poses|Pose]], [[items|item]] and [[machines|machine]]
 
 they are player defined and come in 3 types:
 * Spectrum
 * Urge
 * Meter
 
-**Spectrum humours** contains a number between -3 and 3, without a 0 point
+see [[Archetypes|Archetype]] and [[events|Events]] for how they are used during runtime
 
-**Urges** depletes over time, the player sets a max value
+## Spectrum humours 
+contains a number between -3 and 3, without a 0 point
 
-**Meter** contains a number from 1 to 5
+## Urge
+depletes over time, the player sets a max value
 
-see Archetypes for how they are used during runtime
+## Meter 
+contains a number from 1 to 5
