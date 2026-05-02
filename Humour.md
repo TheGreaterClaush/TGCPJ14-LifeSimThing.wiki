@@ -1,6 +1,8 @@
 # definition:
 humours are values assigned to [[Agents|Agent]], [[Words|Word]], [[Phrase|Phrase]], [[poses|Pose]], [[items|item]] and [[machines|machine]]
 
+humours can be public, a public humour becomes a [[word]], its default uses are defined by its type, public humours can use an alias and be edited in [[WordWorks|Edit Room]]
+
 they are player defined and come in 3 types:
 * Spectrum
 * Urge
